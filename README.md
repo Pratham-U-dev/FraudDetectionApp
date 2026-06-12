@@ -1,89 +1,118 @@
-# 💳 Fraud Detection App (React Native + Node + IBM Cloud)
+# 💳 Fraud Detection App
 
-A mobile-friendly **Fraud Detection System** built using **React Native (Expo)** for the frontend and **Node.js (Express)** for the backend.  
-It integrates with an **IBM Watson Machine Learning** deployment for real-time fraud prediction on banking transactions.
-This project was built for PBL assocaited with SJEC
----
+A mobile-friendly fraud detection system built with **React Native (Expo)** for the frontend and **Node.js with Express** for the backend. It connects to an **IBM Watson Machine Learning** deployment to perform real-time fraud prediction for banking transactions. This project was developed as part of a **PBL at SJEC**.
 
-## 🧰 Tech Stack
+## Features
 
-### **Frontend**
-- React Native (via Expo)
+- Real-time fraud prediction for transaction data
+- Mobile-friendly interface built with React Native
+- Backend API using Express
+- Integration with IBM Watson Machine Learning
+- Simple setup for local development and testing
+
+## Tech Stack
+
+### Frontend
+- React Native (Expo)
 - React Hooks
-- @react-native-picker/picker
+- `@react-native-picker/picker`
 - Fetch API
 
-### **Backend**
-- Node.js (Express)
-- IBM Cloud Machine Learning API
-- CORS + Body Parser
+### Backend
+- Node.js
+- Express
+- IBM Watson Machine Learning API
+- CORS
+- Body Parser
 
----
+## Project Structure
 
-## 📁 Project Structure
-
-```
+```bash
 FraudDetectionApp/
-├── backend.js # Node.js server file
-├── App.js # Main entry point (Expo)
+├── backend.js              # Node.js backend server
+├── App.js                  # Main Expo entry point
 ├── components/
-│ └── FraudForm.js # Core fraud detection form
+│   └── FraudForm.js        # Main fraud detection form
 ├── services/
-│ └── api.js # (Optional) API call logic
+│   └── api.js              # API request logic
 ├── package.json
 ├── package-lock.json
 ├── .gitignore
 └── README.md
 ```
 
----
+## How It Works
 
-## ⚙️ Setup Instructions (for a new machine)
+1. The user enters transaction-related details in the mobile app.
+2. The frontend sends the data to the Node.js backend.
+3. The backend forwards the request to the IBM Watson Machine Learning deployment.
+4. The deployed model returns a prediction.
+5. The app displays whether the transaction is likely fraudulent.
 
-Follow these steps **after cloning** your repository:
+IBM Watson Machine Learning supports deployed models that can be invoked through an API, which matches the architecture used in this project. [web:14][web:20]
 
-### 1️⃣ Clone the repository
+## Setup
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/yourusername/FraudDetectionApp.git
 cd FraudDetectionApp
 ```
 
-2️⃣ Install dependencies
+### 2. Install dependencies
 
-Run this once in your project root:
 ```bash
 npm install
 ```
-This installs both frontend (Expo) and backend dependencies from package.json.
 
-If you face missing module errors later, manually install:
+If you run into missing package errors, install the required modules manually:
 
-```
+```bash
 npm install express cors body-parser node-fetch @react-native-picker/picker
 ```
 
-## **Start the backend**
+## Run the Project
 
-Run the Node.js server:
-```
+### Start the backend
+
+```bash
 node backend.js
 ```
 
-you should see:
-```
-✅ server running on http://localhost:5000
+Expected output:
+
+```bash
+✅ Server running on http://localhost:5000
 ```
 
-## **5️⃣ Start the frontend (Expo)**
+### Start the frontend
 
-Launch Expo in development mode:
-```
+```bash
 npx expo start
 ```
-You’ll see a QR code.
-Open Expo Go app on your Android or iOS device and scan the QR code to view your app.
 
-### Test connectivity between app and backend
+Expo will open a development page with a QR code. Scan the QR code using the **Expo Go** app on your Android or iOS device to run the application.
 
-Ensure both your phone and your laptop are on the same Wi-Fi.
+## Local Testing Notes
+
+- Make sure your laptop and phone are connected to the **same Wi-Fi network**
+- If you are testing on a physical device, replace `localhost` in API calls with your laptop’s local IP address
+- Ensure the backend server is running before submitting requests from the app
+
+## Use Case
+
+This application is designed as a simple demonstration of how machine learning can be integrated into a mobile banking workflow to flag suspicious transactions in real time. It is especially useful as an academic project for understanding mobile development, backend APIs, and ML deployment together. [web:12][web:20]
+
+## Learning Outcomes
+
+This project helped in understanding:
+
+- Mobile app development with React Native and Expo
+- REST API development with Node.js and Express
+- Integration with deployed machine learning models
+- End-to-end flow from user input to prediction response
+
+## License
+
+This project is intended for **educational and learning purposes**.
