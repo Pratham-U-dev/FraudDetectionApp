@@ -2,7 +2,7 @@
 
 A mobile-friendly **Fraud Detection System** built using **React Native (Expo)** for the frontend and **Node.js (Express)** for the backend.  
 It integrates with an **IBM Watson Machine Learning** deployment for real-time fraud prediction on banking transactions.
-
+This project was built for PBL assocaited with SJEC
 ---
 
 ## 🧰 Tech Stack
